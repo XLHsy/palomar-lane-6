@@ -1,0 +1,40 @@
+name: Palomar full preflight
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check-erdos-1111:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: dc081d043651
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"erdos_1111","comparator_config_path":"erdos_1111/comparator.json","formalization_metadata_path":"erdos_1111/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
+  check-erdos-997:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: 1c4147d45937
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"erdos_997","comparator_config_path":"erdos_997/comparator.json","formalization_metadata_path":"erdos_997/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
+  check-erdos-816:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: 4f61ba7ee845
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"erdos_816","comparator_config_path":"erdos_816/comparator.json","formalization_metadata_path":"erdos_816/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
